@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Películas</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}" />
+</head>
+<body>
+<h1>Lista de Películas</h1>
+<div class="peliculas-container">
+    <div th:each="pelicula : ${peliculas}" class="pelicula-card">
+        <h2 th:text="${pelicula.nombre}">Título</h2>
+    </div>
+</div>
+</body>
+</html>
